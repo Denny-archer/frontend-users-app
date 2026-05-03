@@ -1,0 +1,1 @@
+{"version":3,"sourceRoot":"","sources":["../scss/main.scss","../scss/_variables.scss","../scss/_mixins.scss"],"names":[],"mappings":"AAGA;EACI;EACA,kBCJC;EDKD;EACA;;;AAGJ;EACI,YCXM;EDYN;EACA;EACA;;;AAGJ;EACI;EACA;EACA;EACA;;;AAGJ;EACI;EACA;EACA;EACA;;AAGA;EACI;;AAGJ;EACI,OCpCE;EDqCF;;AAGJ;EACI,OCvCD;;;AD2CP;EE5CI;EACA;EACA;EF4CA","file":"style.css"}

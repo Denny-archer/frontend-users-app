@@ -1,0 +1,49 @@
+@use 'variables';
+@use 'mixins';
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: variables.$bg;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background: variables.$primary;
+    color: white;
+    padding: 16px;
+    text-align: center;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 16px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 8px;
+    padding: 16px;
+    transition: 0.2s;
+
+
+    &:hover {
+        transform: scale(1.02);
+    }
+
+    h2 {
+        color: variables.$primary;
+        font-size: 18px;
+    }
+
+    p {
+        color: variables.$text;
+    }
+}
+
+#loader {
+    @include mixins.flex-center;
+    height: 100px;
+}
